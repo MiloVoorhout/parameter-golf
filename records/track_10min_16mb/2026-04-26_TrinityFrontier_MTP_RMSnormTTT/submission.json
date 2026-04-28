@@ -1,0 +1,9 @@
+{
+  "name": "PR #1813 + MTP + RMSNorm gain-only TTT",
+  "val_bpb": null,
+  "bytes_total": null,
+  "blurb": "Two additions to PR #1813's Scylla + Full GPTQ + XSA-all + FA3 + 3-layer depth recurrence stack. (1) Multi-Token Prediction with low-rank residual heads (D->R->D, R=32, B zero-init) and aux CE on tokens t+2; training-only, gated by self.training. (2) Per-feature learnable RMSNorm rms_gain plus a gain-only restriction of the existing eval_val_sliding_ttt SGD inner loop; trunk frozen, MTP muted during the TTT pass.",
+  "author": "Milo Voorhout",
+  "github_id": "MiloVoorhout",
+  "date": "2026-04-28"
+}
